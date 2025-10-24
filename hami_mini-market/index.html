@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hami MiniMarket</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/image.png">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Hami Mini Market</div>
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="menuToggle">☰</button>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Fresh. Local. Trusted.</h1>
+      <p>Your community shop for the best fruits and vegetables.</p>
+      <button onclick="scrollToSection('products')">Shop Now</button>
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Our Fresh Products</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="images/eaca21af-b758-418e-91d9-116b51ea0387.jpg" alt="Apples">
+        <h3>Apples</h3>
+      </div>
+      <div class="card">
+        <img src="images/9df82e9f-b497-4b85-a13a-33231591a94b.jpg" alt="Bananas">
+        <h3>Bananas</h3>
+      </div>
+      <div class="card">
+        <img src="images/d706976a-c0c8-49b2-bf0f-0eb488e8061f.jpg" alt="Carrots">
+        <h3>Carrots</h3>
+      </div>
+      <div class="card">
+        <img src="images/313ebf51-3da6-49b8-ad00-4c83a854faec.jpg" alt="Tomatoes">
+        <h3>Tomatoes</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+  <div class="container">
+    <h2>About 
+      <span>Hami Mini</span></h2>
+    <p>Welcome to <strong>Hami Mini</strong> – your fresh market for high-quality fruits and vegetables! 🍎🥕</p>
+    <p>We bring nature's goodness straight to your table, ensuring freshness, taste, and healthy choices every day.</p>
+    <p>Our mission is to make your daily meals colorful, nutritious, and delicious. Experience the joy of eating fresh, with <strong>Hami Mini</strong> – where quality meets convenience.</p>
+  </div>
+</section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Hami MiniMarket | Follow us:</p>
+    <div class="socials">
+      <a href="https://www.facebook.com/groups/230156310811009/user/61581229013400" target="_blank">Facebook</a>
+      <a href="https://api.whatsapp.com/send?phone=%2B252687200733&app=facebook&entry_point=page_cta&fbclid=IwY2xjawNhgGdleHRuA2FlbQIxMABicmlkETFWQjBiNmhkSmNxMlVza0pqAR411RVyusWic6JP3wQ-58fOCHKIUdD63Jv3mKOZDk2VRrHjb70WXOds2JVHLA_aem_pNIQrJ1f4uI0aSsC7QyYag" target="_blank">whatsapp</a>
+      <a href="https://discord.gg/MVBkFbJA" target="_blank" >Discord</a>
+    </div>
+    <button id="backToTop">⬆ Back to Top</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
